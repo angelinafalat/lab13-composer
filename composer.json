@@ -1,0 +1,20 @@
+{
+    "name": "student/lab-composer",
+    "description": "My lab work with composter",
+    "type": "project",
+    "require": {
+        "nesbot/carbon": "^2.73"
+    },
+    "autoload": {
+        "psr-4": {
+            "LabComposer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anhelina",
+            "email": "angelinafalat@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
